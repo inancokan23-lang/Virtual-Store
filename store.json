@@ -1,0 +1,28 @@
+{
+  "name": "Virtual Store",
+  "apps": [
+    {
+      "package": "app.virtualleague.lig",
+      "name": "Virtual League",
+      "versionCode": 6,
+      "versionName": "1.5",
+      "apk": "1.4-Virtual-League.apk",
+      "sha256": "5d4864f27d935d09022cf84e1bbcb12c59bf3808ae045f1349315f2e92ba7f97",
+      "size": 5314373,
+      "minSdk": 24,
+      "icon": "icons/app.virtualleague.lig.png",
+      "summary": "Sanal PES ligi: transferler, fikstür ve solo mod"
+    },
+    {
+      "package": "com.virtualstore.app",
+      "name": "Virtual Store",
+      "versionCode": 2,
+      "versionName": "1.1",
+      "apk": "apks/VirtualStore.apk",
+      "sha256": "ced4135f8dbec640f91542485d9b194a8509217c0288d021d92549a685750234",
+      "size": 63225,
+      "minSdk": 23,
+      "icon": "icons/com.virtualstore.app.png"
+    }
+  ]
+}

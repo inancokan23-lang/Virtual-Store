@@ -1,0 +1,26 @@
+name: Magazayi guncelle
+on:
+  push:
+    paths: ['**.apk', 'bilgi/**', '.github/**']
+  release:
+    types: [published, edited, deleted]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: magaza
+jobs:
+  liste:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - run: sudo apt-get update && sudo apt-get install -y aapt
+      - run: python3 .github/liste.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          git config user.name magaza-bot
+          git config user.email magaza-bot@users.noreply.github.com
+          git add store.json icons
+          git diff --cached --quiet || (git commit -m "Magaza listesi guncellendi" && git push)
