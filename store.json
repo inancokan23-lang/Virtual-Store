@@ -4,14 +4,15 @@
     {
       "package": "app.virtualleague.lig",
       "name": "Virtual League",
-      "versionCode": 6,
-      "versionName": "1.5",
-      "apk": "1.4-Virtual-League.apk",
-      "sha256": "5d4864f27d935d09022cf84e1bbcb12c59bf3808ae045f1349315f2e92ba7f97",
-      "size": 5314373,
+      "versionCode": 8,
+      "versionName": "1.7",
+      "apk": "apks/Virtual-League.apk",
+      "sha256": "4108d35417e5b6cd5f5ab53b20360280982b64c4bbdcbbbbc5417123d0fba59d",
+      "size": 5359429,
       "minSdk": 24,
       "icon": "icons/app.virtualleague.lig.png",
-      "summary": "Sanal PES ligi: transferler, fikstür ve solo mod"
+      "summary": "Sanal PES ligi: transferler, fikstür ve solo mod",
+      "changes": "1.7: All time kadrolar, yeni maç ekranı, parmakla şut, sürükleyerek kadro dizme, özel sohbet, sade sekmeler ve futbol asistanı Hoca."
     },
     {
       "package": "com.virtualstore.app",
