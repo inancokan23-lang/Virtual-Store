@@ -4,15 +4,15 @@
     {
       "package": "app.virtualleague.lig",
       "name": "Virtual League",
-      "versionCode": 8,
-      "versionName": "1.7",
+      "versionCode": 9,
+      "versionName": "1.8",
       "apk": "apks/Virtual-League.apk",
-      "sha256": "4108d35417e5b6cd5f5ab53b20360280982b64c4bbdcbbbbc5417123d0fba59d",
-      "size": 5359429,
+      "sha256": "38a8e23a558a653c75b63050d757efa3a1c41312bda9a942e18d56d4a919c62f",
+      "size": 5408747,
       "minSdk": 24,
       "icon": "icons/app.virtualleague.lig.png",
       "summary": "Sanal PES ligi: transferler, fikstür ve solo mod",
-      "changes": "1.7: All time kadrolar, yeni maç ekranı, parmakla şut, sürükleyerek kadro dizme, özel sohbet, sade sekmeler ve futbol asistanı Hoca."
+      "changes": "1.8: Haftanın 11'i, puan durumu, haftanın sonuçları ve haftanın oyuncusu altın-gümüş görseller olarak alınıyor. Altı lig için All Time takımı eklendi (İngiltere All Time gibi)."
     },
     {
       "package": "com.virtualstore.app",
