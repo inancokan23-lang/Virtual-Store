@@ -4,15 +4,15 @@
     {
       "package": "app.virtualleague.lig",
       "name": "Virtual League",
-      "versionCode": 9,
-      "versionName": "1.8",
+      "versionCode": 10,
+      "versionName": "1.9",
       "apk": "apks/Virtual-League.apk",
-      "sha256": "38a8e23a558a653c75b63050d757efa3a1c41312bda9a942e18d56d4a919c62f",
+      "sha256": "340edd93868eff4890e495cdefb13a9525b5fa64d9da06c0e485ca1a7d762c17",
       "size": 5408747,
       "minSdk": 24,
       "icon": "icons/app.virtualleague.lig.png",
       "summary": "Sanal PES ligi: transferler, fikstür ve solo mod",
-      "changes": "1.8: Haftanın 11'i, puan durumu, haftanın sonuçları ve haftanın oyuncusu altın-gümüş görseller olarak alınıyor. Altı lig için All Time takımı eklendi (İngiltere All Time gibi)."
+      "changes": "1.9: Bazı oyuncuların değerinin 10 € gibi görünmesi düzeltildi. Bozulmuş değerler lig açılınca kendiliğinden düzelir."
     },
     {
       "package": "com.virtualstore.app",
