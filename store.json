@@ -4,15 +4,15 @@
     {
       "package": "app.virtualleague.lig",
       "name": "Virtual League",
-      "versionCode": 10,
-      "versionName": "1.9",
+      "versionCode": 11,
+      "versionName": "2.0",
       "apk": "apks/Virtual-League.apk",
-      "sha256": "340edd93868eff4890e495cdefb13a9525b5fa64d9da06c0e485ca1a7d762c17",
+      "sha256": "d38c026610bbf4c21d912f7b710dfad2a61af4724878d0e53f7e591ea0f89e88",
       "size": 5408747,
       "minSdk": 24,
       "icon": "icons/app.virtualleague.lig.png",
       "summary": "Sanal PES ligi: transferler, fikstür ve solo mod",
-      "changes": "1.9: Bazı oyuncuların değerinin 10 € gibi görünmesi düzeltildi. Bozulmuş değerler lig açılınca kendiliğinden düzelir."
+      "changes": "2.0: Oyuncular ana sayfada sıradaki 2 maçını görür, fikstürün tamamı yalnızca kurucu ve yöneticilerde. Fikstürün fotoğrafı alınabiliyor. Skor tahmini kaldırıldı."
     },
     {
       "package": "com.virtualstore.app",
